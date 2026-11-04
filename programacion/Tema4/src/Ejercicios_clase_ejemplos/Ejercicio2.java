@@ -1,4 +1,4 @@
-package Ejercicios_clase.ejemplos;
+package Ejercicios_clase_ejemplos;
 
 import java.util.Scanner;
 

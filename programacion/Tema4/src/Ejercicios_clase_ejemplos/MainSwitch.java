@@ -1,4 +1,4 @@
-package Ejercicios_clase.ejemplos;
+package Ejercicios_clase_ejemplos;
 
 public class MainSwitch {
     public static void main(String[] args) {

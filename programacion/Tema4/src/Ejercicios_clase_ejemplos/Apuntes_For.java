@@ -1,4 +1,4 @@
-package Ejercicios_clase.ejemplos;//estructuras de repeticio, lo ejecutara el numero "n" veces que s eindique
+package Ejercicios_clase_ejemplos;//estructuras de repeticio, lo ejecutara el numero "n" veces que s eindique
 //1º estructura de repeticion foreach (repite un conjunto de lineas (bloque), dependiendo de un rango de datos (0veces....nveces)
 // problema principal-> que ocurra bucle infinito
 //2º estructura while -> ejecuto un bloque dependiendo de ua condicion booleana (garantizo la ejecucion de 0 a n veces)

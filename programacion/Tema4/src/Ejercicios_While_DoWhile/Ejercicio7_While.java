@@ -15,7 +15,7 @@ public class Ejercicio7_While {
         while(contador<=cantidad){
             System.out.println("introduce el digito " + contador);
             digito = teclado.nextDouble();
-            contador = contador + 1;
+            contador = contador + 1;  // contador ++ es mas correcto
 
 
             suma = suma + digito;

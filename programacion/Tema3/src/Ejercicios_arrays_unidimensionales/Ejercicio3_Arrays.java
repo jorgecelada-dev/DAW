@@ -9,7 +9,7 @@ import java.util.Scanner;
 public class Ejercicio3_Arrays {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
-        String[] nombre = new String[5];
+        String[] nombre = new String[5];                 // cuando sabemos el tamaño pero lo queremos con casillas vacias
 
         for(int i = 0; i<5; i++){
             System.out.println("Introduce el nombre " + (i+1));  //por el cero

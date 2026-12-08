@@ -12,7 +12,7 @@ public class Ejercicio7_Arrays {
     int mayor = 0;
     int menor = 10000;
 
-    for(int i=0; i<6; i++){
+    for(int i=0; i< numeros.length; i++){
         if (numeros[i]>mayor){
             mayor = numeros[i];
         }

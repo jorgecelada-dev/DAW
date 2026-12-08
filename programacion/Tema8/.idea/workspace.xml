@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="0926c715-53f4-48aa-a7ea-233296f4665c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../EjercicioColegio/Colegio/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EjercicioColegio/Colegio/src/controler/Colegio.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EjercicioColegio/Colegio/src/model/Alumno.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EjercicioColegio/Colegio/src/utils/NotaExcepcion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EjercicioFutbol/LigaDeFutbol/src/model/Equipo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EjercicioFutbol/LigaDeFutbol/src/model/Jugador.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EjercicioFutbol/LigaDeFutbol/src/model/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EjercicioFutbol/LigaDeFutbol/src/util/Posiciones.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Listas/Listas/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Listas/Listas/src/MainInvisible.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lenguajes-de-marcas/Kiosko Maldonado/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../lenguajes-de-marcas/Kiosko Maldonado/index.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "jorgecelada-dev"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/jorgecelada-dev/DAW.git",
+    "accountId": "db184d8d-42ce-425b-b0c2-81f5224ad69b"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="3NBjjsN4lQB12gthOhxxw2u4d5K" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Usuario/Documents/GitHub/DAW/programacion/Tema8"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0926c715-53f4-48aa-a7ea-233296f4665c" name="Changes" comment="" />
+      <created>1796727493024</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796727493024</updated>
+    </task>
+    <servers />
+  </component>
+</project>
